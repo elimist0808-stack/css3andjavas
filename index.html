@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IT Elective Web Development Lab Activity</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <noscript>
+    Javascript is disabled in your browser. Please enable it to continue.
+  </noscript>
+
+  <div class="container">
+
+    <section class="hero">
+      <div class="tag">IT Elective • Web Development</div>
+      <h1>CSS3 and JavaScript Laboratory Activity</h1>
+      <p>
+        This website demonstrates HTML, CSS3, and JavaScript in one interactive and visually appealing
+        activity page. It follows the required tasks while avoiding a plain student-style theme.
+      </p>
+
+      <div class="chips">
+        <span class="chip">Rounded Corners</span>
+        <span class="chip">Text Shadows</span>
+        <span class="chip">Switch Logic</span>
+        <span class="chip">Object + this</span>
+        <span class="chip">DOM Manipulation</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>1. Overview</h2>
+      <p>
+        This laboratory activity explores the synergy between CSS3 and JavaScript to build dynamic and
+        responsive user interfaces. CSS3 handles layout and visual styling, while JavaScript adds logic
+        and interactivity.
+      </p>
+
+      <div class="grid">
+        <div class="panel">
+          <h3>Learning Objectives</h3>
+          <ul>
+            <li>Implement CSS3 properties such as <strong>border-radius</strong> and <strong>text-shadow</strong>.</li>
+            <li>Use JavaScript variables, arithmetic operators, and DOM methods.</li>
+            <li>Apply <strong>switch</strong> statements for logic-driven styling.</li>
+            <li>Use JavaScript objects and the <strong>this</strong> keyword.</li>
+            <li>Create responsive and interactive web content.</li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <h3>Browser Reminder</h3>
+          <p>
+            JavaScript must be enabled. The required
+            <span class="code">&lt;noscript&gt;</span> block is already included above.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>2. Task 1: Dynamic Visual Effects using Variables and Arithmetic</h2>
+      <p>
+        <strong>Objective:</strong> Use JavaScript arithmetic operators and string concatenation to modify CSS3 properties in real time.
+      </p>
+
+      <div class="grid">
+        <div class="panel">
+          <h3>Interactive Demo</h3>
+
+          <div class="controls">
+            <div class="row">
+              <div>
+                <label for="valueOne">Value 1</label>
+                <input type="number" id="valueOne" value="20" min="0" max="150" />
+              </div>
+
+              <div>
+                <label for="valueTwo">Value 2</label>
+                <input type="number" id="valueTwo" value="30" min="0" max="150" />
+              </div>
+            </div>
+
+            <button class="btn-primary" onclick="adjustRadius()">Adjust Radius</button>
+          </div>
+
+          <div id="visual-box">visual-box</div>
+
+          <div class="status" id="radiusStatus">
+            Click the button to calculate the border radius.
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>Requirement Check</h3>
+          <ul>
+            <li>Has a <span class="code">div</span> with id <span class="code">visual-box</span>.</li>
+            <li>Button triggers <span class="code">adjustRadius()</span>.</li>
+            <li>Uses <span class="code">var</span> variables.</li>
+            <li>Uses the <span class="code">+</span> operator.</li>
+            <li>Concatenates the result with <span class="code">"px"</span>.</li>
+          </ul>
+
+          <p class="note">
+            If <strong>"px"</strong> is omitted, the browser may treat the value as invalid for
+            <strong>border-radius</strong>, so the rounded corners will not appear properly.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>3. Task 2: Logic-Driven Styling with Control Structures</h2>
+      <p>
+        <strong>Objective:</strong> Implement a switch statement to evaluate a grade variable and apply CSS shadow effects.
+      </p>
+
+      <div class="grid">
+        <div class="panel">
+          <h3>Student Performance</h3>
+
+          <div id="performanceTitle">Student Performance</div>
+
+          <div class="controls">
+            <div>
+              <label for="gradeSelector">Select Grade</label>
+              <select id="gradeSelector">
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="F">F</option>
+                <option value="X">Default / Unknown</option>
+              </select>
+            </div>
+
+            <button class="btn-secondary" onclick="evaluateGrade()">Apply Grade Style</button>
+          </div>
+
+          <div class="status" id="gradeStatus">
+            Choose a grade and apply the style.
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>Implemented Cases</h3>
+          <ul>
+            <li><strong>A</strong> - white text with multiple shadows</li>
+            <li><strong>B</strong> - “Pretty good” with blue neon glow</li>
+            <li><strong>C</strong> - “Passed” with standard shadow</li>
+            <li><strong>F</strong> - red shadow</li>
+            <li><strong>Default</strong> - no text shadow</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>4. Task 3: Object-Oriented Component Styling</h2>
+      <p>
+        <strong>Objective:</strong> Utilize a JavaScript object literal and the <span class="code">this</span> keyword to manage UI styles.
+      </p>
+
+      <div class="grid">
+        <div class="panel">
+          <h3>Interactive Component</h3>
+
+          <div id="component-card">
+            <h4>Adaptive Interface Card</h4>
+            <p>
+              This card changes its appearance using an object literal and internal method logic.
+            </p>
+          </div>
+
+          <div class="controls">
+            <div class="row">
+              <button class="btn-primary" onclick="componentStyle.applyStyle('aurora')">Aurora</button>
+              <button class="btn-secondary" onclick="componentStyle.applyStyle('ember')">Ember</button>
+              <button class="btn-ghost" onclick="componentStyle.applyStyle('midnight')">Midnight</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>Task 3 Note</h3>
+          <p>
+            Since the last part in the screenshot is cut off, it was completed logically by adding a method
+            named <span class="code">applyStyle()</span> inside the object.
+          </p>
+          <ul>
+            <li>Object literal: <span class="code">componentStyle</span></li>
+            <li>Properties: <span class="code">color</span>, <span class="code">backgroundColor</span>, <span class="code">shadow</span></li>
+            <li>Method uses <span class="code">this</span> to apply object properties</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
